@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-30T17:43:00.614Z",
+  "problems": [
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "leet/0509-fibonacci-number/",
+      "readmePath": "leet/0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0509-fibonacci-number.py",
+          "path": "leet/0509-fibonacci-number/0509-fibonacci-number.py",
+          "sha": "dc817070b3fbdbc811cdfb8befbea947ee050f6a",
+          "lastSyncedAt": "2026-12-30T17:43:00.614Z"
+        }
+      ]
+    }
+  ]
+}
